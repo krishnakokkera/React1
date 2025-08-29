@@ -1,0 +1,43 @@
+*{
+padding: 0px;
+margin: 0px;
+box-sizing: border-box;
+background-color: black;
+color: bisque;
+
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', 
+Geneva, Verdana, sans-serif;
+
+}
+.card{
+  border: 5px solid yellow ;
+  margin: 250px auto;
+  padding: 50px;
+  width: 380px;
+  border-radius: 20px;
+
+  
+}
+.navbar
+{
+  font-size: large;
+  display: flex;
+
+  justify-content: space-between;
+  padding-bottom: 50px;
+}
+.heading
+{
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  font-weight: 300px;
+}
+.img
+{
+  font-weight: 900px;
+}
+.list
+{
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+font-size: large;
+line-height: normal;
+}
